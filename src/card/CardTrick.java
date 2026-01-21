@@ -42,7 +42,10 @@ public class CardTrick {
             magicHand[i]=c;
             
         }
-        
+
+        Card luckyCard = new Card();
+        luckyCard.setValue(7);
+        luckyCard.setSuit("Clubs");
         
         
         Scanner input = new Scanner(System.in);
